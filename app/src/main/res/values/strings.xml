@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quotes App</string>
+    <string name="quotes_subtitle">Daily inspiration &amp; wisdom</string>
+
+    <string name="category_all">All</string>
+    <string name="category_motivation">Motivation</string>
+    <string name="category_mindset">Mindset</string>
+    <string name="category_success">Success</string>
+    <string name="category_creativity">Creativity</string>
+    <string name="category_wisdom">Wisdom</string>
+    <string name="category_favorites">Favorites</string>
+
+    <string name="btn_previous">Prev</string>
+    <string name="btn_random">Random</string>
+    <string name="btn_next">Next Quote</string>
+    <string name="btn_share">Share Quote</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_favorite">Favorite</string>
+
+    <string name="share_quote_title">Share quote via</string>
+    <string name="share_quote_subject">Inspirational Quote</string>
+    <string name="quote_copied">Quote copied to clipboard</string>
+    <string name="added_to_favorites">Saved to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+
+    <string name="empty_favorites_title">No favorite quotes yet</string>
+    <string name="empty_favorites_subtitle">Tap the heart icon on any quote to save it here for quick access.</string>
+    <string name="browse_all_quotes">Browse All Quotes</string>
+    <string name="tap_random_hint">Tip: Tap Random for a surprise quote or Share to inspire a friend.</string>
+</resources>

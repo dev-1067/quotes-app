@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#7C3AED</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#EDE9FE</color>
+    <color name="md_theme_onPrimaryContainer">#2E1065</color>
+    <color name="md_theme_secondary">#F59E0B</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_background">#FAF8FF</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#1E1B4B</color>
+    <color name="md_theme_onSurfaceVariant">#5B5778</color>
+    <color name="md_theme_outline">#DDD6FE</color>
+
+    <color name="md_theme_dark_primary">#A78BFA</color>
+    <color name="md_theme_dark_onPrimary">#2E1065</color>
+    <color name="md_theme_dark_background">#0F0D1A</color>
+    <color name="md_theme_dark_surface">#1A162B</color>
+    <color name="md_theme_dark_onSurface">#F5F3FF</color>
+    <color name="md_theme_dark_onSurfaceVariant">#B4AED0</color>
+    <color name="md_theme_dark_outline">#3B335B</color>
+
+    <!-- Dynamic Quote Card Gradient/Theme Colors -->
+    <color name="quote_card_1">#312E81</color>
+    <color name="quote_card_2">#0F766E</color>
+    <color name="quote_card_3">#7C2D12</color>
+    <color name="quote_card_4">#1E3A8A</color>
+    <color name="quote_card_5">#6B21A8</color>
+    <color name="quote_card_6">#065F46</color>
+
+    <color name="quote_ink_white">#FFFFFF</color>
+    <color name="quote_ink_subtle">#E2E8F0</color>
+    <color name="favorite_active">#FB7185</color>
+</resources>
